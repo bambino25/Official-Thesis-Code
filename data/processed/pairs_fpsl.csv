@@ -1,0 +1,601 @@
+source_name,source_path,source_description,target_name,target_path,target_description,scenario
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",id,id,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",transport_company,transport_company,either single or double company name in case of a match (import and export company names).,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",date,date,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",trade,trade,"type of order, import export or combined in case of matches.",fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",stops_locations,stops_locations,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",origin,stops_locations.origin,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",name,stops_locations.origin.name,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",lat,stops_locations.origin.lat,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",lon,stops_locations.origin.lon,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",import_client,stops_locations.import_client,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",name,stops_locations.import_client.name,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",lat,stops_locations.import_client.lat,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",lon,stops_locations.import_client.lon,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",export_client,stops_locations.export_client,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",name,stops_locations.export_client.name,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",lat,stops_locations.export_client.lat,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",lon,stops_locations.export_client.lon,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",destination,stops_locations.destination,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",name,stops_locations.destination.name,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",lat,stops_locations.destination.lat,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",lon,stops_locations.destination.lon,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",container_type,container_type,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",container_owner,container_owner,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",stops_time_window,stops_time_window,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",pickup_loc,stops_time_window.pickup_loc,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",start,stops_time_window.pickup_loc.start,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",end,stops_time_window.pickup_loc.end,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",dropoff_loc,stops_time_window.dropoff_loc,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",start,stops_time_window.dropoff_loc.start,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",end,stops_time_window.dropoff_loc.end,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",import_loc,stops_time_window.import_loc,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",start,stops_time_window.import_loc.start,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",end,stops_time_window.import_loc.end,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",export_loc,stops_time_window.export_loc,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",start,stops_time_window.export_loc.start,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",end,stops_time_window.export_loc.end,,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",_distance,_distance,complex object tbd,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",import_id,import_id,in case of combined order this indicates the id of the original import-only order.,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",export_id,export_id,in case of combined order this indicates the id of the original export-only order.,fpsl
+messageid,messageid,"unieke identificatie van dit individuele bericht. als een messageid meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date",export_kms,export_kms,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",id,id,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",transport_company,transport_company,either single or double company name in case of a match (import and export company names).,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",date,date,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",trade,trade,"type of order, import export or combined in case of matches.",fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",stops_locations,stops_locations,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",origin,stops_locations.origin,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",name,stops_locations.origin.name,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",lat,stops_locations.origin.lat,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",lon,stops_locations.origin.lon,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",import_client,stops_locations.import_client,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",name,stops_locations.import_client.name,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",lat,stops_locations.import_client.lat,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",lon,stops_locations.import_client.lon,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",export_client,stops_locations.export_client,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",name,stops_locations.export_client.name,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",lat,stops_locations.export_client.lat,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",lon,stops_locations.export_client.lon,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",destination,stops_locations.destination,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",name,stops_locations.destination.name,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",lat,stops_locations.destination.lat,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",lon,stops_locations.destination.lon,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",container_type,container_type,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",container_owner,container_owner,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",stops_time_window,stops_time_window,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",pickup_loc,stops_time_window.pickup_loc,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",start,stops_time_window.pickup_loc.start,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",end,stops_time_window.pickup_loc.end,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",dropoff_loc,stops_time_window.dropoff_loc,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",start,stops_time_window.dropoff_loc.start,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",end,stops_time_window.dropoff_loc.end,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",import_loc,stops_time_window.import_loc,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",start,stops_time_window.import_loc.start,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",end,stops_time_window.import_loc.end,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",export_loc,stops_time_window.export_loc,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",start,stops_time_window.export_loc.start,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",end,stops_time_window.export_loc.end,,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",_distance,_distance,complex object tbd,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",import_id,import_id,in case of combined order this indicates the id of the original import-only order.,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",export_id,export_id,in case of combined order this indicates the id of the original export-only order.,fpsl
+sentat,sentat,"tijdstip waarop het bericht door de inzender is samengesteld, in iso 8601 met expliciete tijdzone-offset",export_kms,export_kms,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,id,id,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,transport_company,transport_company,either single or double company name in case of a match (import and export company names).,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,date,date,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,trade,trade,"type of order, import export or combined in case of matches.",fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,stops_locations,stops_locations,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,origin,stops_locations.origin,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,name,stops_locations.origin.name,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,lat,stops_locations.origin.lat,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,lon,stops_locations.origin.lon,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,import_client,stops_locations.import_client,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,name,stops_locations.import_client.name,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,lat,stops_locations.import_client.lat,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,lon,stops_locations.import_client.lon,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,export_client,stops_locations.export_client,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,name,stops_locations.export_client.name,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,lat,stops_locations.export_client.lat,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,lon,stops_locations.export_client.lon,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,destination,stops_locations.destination,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,name,stops_locations.destination.name,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,lat,stops_locations.destination.lat,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,lon,stops_locations.destination.lon,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,container_type,container_type,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,container_owner,container_owner,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,stops_time_window,stops_time_window,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,pickup_loc,stops_time_window.pickup_loc,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,start,stops_time_window.pickup_loc.start,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,end,stops_time_window.pickup_loc.end,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,dropoff_loc,stops_time_window.dropoff_loc,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,start,stops_time_window.dropoff_loc.start,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,end,stops_time_window.dropoff_loc.end,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,import_loc,stops_time_window.import_loc,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,start,stops_time_window.import_loc.start,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,end,stops_time_window.import_loc.end,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,export_loc,stops_time_window.export_loc,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,start,stops_time_window.export_loc.start,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,end,stops_time_window.export_loc.end,,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,_distance,_distance,complex object tbd,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,import_id,import_id,in case of combined order this indicates the id of the original import-only order.,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,export_id,export_id,in case of combined order this indicates the id of the original export-only order.,fpsl
+sender,sender,identificatie van de partij die het bericht verstuurt,export_kms,export_kms,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",id,id,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",transport_company,transport_company,either single or double company name in case of a match (import and export company names).,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",date,date,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",trade,trade,"type of order, import export or combined in case of matches.",fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",stops_locations,stops_locations,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",origin,stops_locations.origin,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",name,stops_locations.origin.name,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",lat,stops_locations.origin.lat,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",lon,stops_locations.origin.lon,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",import_client,stops_locations.import_client,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",name,stops_locations.import_client.name,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",lat,stops_locations.import_client.lat,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",lon,stops_locations.import_client.lon,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",export_client,stops_locations.export_client,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",name,stops_locations.export_client.name,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",lat,stops_locations.export_client.lat,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",lon,stops_locations.export_client.lon,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",destination,stops_locations.destination,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",name,stops_locations.destination.name,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",lat,stops_locations.destination.lat,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",lon,stops_locations.destination.lon,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",container_type,container_type,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",container_owner,container_owner,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",stops_time_window,stops_time_window,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",pickup_loc,stops_time_window.pickup_loc,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",start,stops_time_window.pickup_loc.start,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",end,stops_time_window.pickup_loc.end,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",dropoff_loc,stops_time_window.dropoff_loc,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",start,stops_time_window.dropoff_loc.start,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",end,stops_time_window.dropoff_loc.end,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",import_loc,stops_time_window.import_loc,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",start,stops_time_window.import_loc.start,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",end,stops_time_window.import_loc.end,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",export_loc,stops_time_window.export_loc,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",start,stops_time_window.export_loc.start,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",end,stops_time_window.export_loc.end,,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",_distance,_distance,complex object tbd,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",import_id,import_id,in case of combined order this indicates the id of the original import-only order.,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",export_id,export_id,in case of combined order this indicates the id of the original export-only order.,fpsl
+code,sender.code,"korte unieke code van de inzender, hoofdletters en cijfers",export_kms,export_kms,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,id,id,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,transport_company,transport_company,either single or double company name in case of a match (import and export company names).,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,date,date,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,trade,trade,"type of order, import export or combined in case of matches.",fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,stops_locations,stops_locations,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,origin,stops_locations.origin,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,name,stops_locations.origin.name,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,lat,stops_locations.origin.lat,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,lon,stops_locations.origin.lon,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,import_client,stops_locations.import_client,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,name,stops_locations.import_client.name,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,lat,stops_locations.import_client.lat,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,lon,stops_locations.import_client.lon,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,export_client,stops_locations.export_client,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,name,stops_locations.export_client.name,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,lat,stops_locations.export_client.lat,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,lon,stops_locations.export_client.lon,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,destination,stops_locations.destination,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,name,stops_locations.destination.name,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,lat,stops_locations.destination.lat,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,lon,stops_locations.destination.lon,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,container_type,container_type,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,container_owner,container_owner,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,stops_time_window,stops_time_window,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,pickup_loc,stops_time_window.pickup_loc,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,start,stops_time_window.pickup_loc.start,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,end,stops_time_window.pickup_loc.end,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,dropoff_loc,stops_time_window.dropoff_loc,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,start,stops_time_window.dropoff_loc.start,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,end,stops_time_window.dropoff_loc.end,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,import_loc,stops_time_window.import_loc,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,start,stops_time_window.import_loc.start,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,end,stops_time_window.import_loc.end,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,export_loc,stops_time_window.export_loc,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,start,stops_time_window.export_loc.start,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,end,stops_time_window.export_loc.end,,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,_distance,_distance,complex object tbd,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,import_id,import_id,in case of combined order this indicates the id of the original import-only order.,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,export_id,export_id,in case of combined order this indicates the id of the original export-only order.,fpsl
+name,sender.name,volledige bedrijfsnaam van de inzender,export_kms,export_kms,,fpsl
+order,order,de eigenlijke transportorder,id,id,,fpsl
+order,order,de eigenlijke transportorder,transport_company,transport_company,either single or double company name in case of a match (import and export company names).,fpsl
+order,order,de eigenlijke transportorder,date,date,,fpsl
+order,order,de eigenlijke transportorder,trade,trade,"type of order, import export or combined in case of matches.",fpsl
+order,order,de eigenlijke transportorder,stops_locations,stops_locations,,fpsl
+order,order,de eigenlijke transportorder,origin,stops_locations.origin,,fpsl
+order,order,de eigenlijke transportorder,name,stops_locations.origin.name,,fpsl
+order,order,de eigenlijke transportorder,lat,stops_locations.origin.lat,,fpsl
+order,order,de eigenlijke transportorder,lon,stops_locations.origin.lon,,fpsl
+order,order,de eigenlijke transportorder,import_client,stops_locations.import_client,,fpsl
+order,order,de eigenlijke transportorder,name,stops_locations.import_client.name,,fpsl
+order,order,de eigenlijke transportorder,lat,stops_locations.import_client.lat,,fpsl
+order,order,de eigenlijke transportorder,lon,stops_locations.import_client.lon,,fpsl
+order,order,de eigenlijke transportorder,export_client,stops_locations.export_client,,fpsl
+order,order,de eigenlijke transportorder,name,stops_locations.export_client.name,,fpsl
+order,order,de eigenlijke transportorder,lat,stops_locations.export_client.lat,,fpsl
+order,order,de eigenlijke transportorder,lon,stops_locations.export_client.lon,,fpsl
+order,order,de eigenlijke transportorder,destination,stops_locations.destination,,fpsl
+order,order,de eigenlijke transportorder,name,stops_locations.destination.name,,fpsl
+order,order,de eigenlijke transportorder,lat,stops_locations.destination.lat,,fpsl
+order,order,de eigenlijke transportorder,lon,stops_locations.destination.lon,,fpsl
+order,order,de eigenlijke transportorder,container_type,container_type,,fpsl
+order,order,de eigenlijke transportorder,container_owner,container_owner,,fpsl
+order,order,de eigenlijke transportorder,stops_time_window,stops_time_window,,fpsl
+order,order,de eigenlijke transportorder,pickup_loc,stops_time_window.pickup_loc,,fpsl
+order,order,de eigenlijke transportorder,start,stops_time_window.pickup_loc.start,,fpsl
+order,order,de eigenlijke transportorder,end,stops_time_window.pickup_loc.end,,fpsl
+order,order,de eigenlijke transportorder,dropoff_loc,stops_time_window.dropoff_loc,,fpsl
+order,order,de eigenlijke transportorder,start,stops_time_window.dropoff_loc.start,,fpsl
+order,order,de eigenlijke transportorder,end,stops_time_window.dropoff_loc.end,,fpsl
+order,order,de eigenlijke transportorder,import_loc,stops_time_window.import_loc,,fpsl
+order,order,de eigenlijke transportorder,start,stops_time_window.import_loc.start,,fpsl
+order,order,de eigenlijke transportorder,end,stops_time_window.import_loc.end,,fpsl
+order,order,de eigenlijke transportorder,export_loc,stops_time_window.export_loc,,fpsl
+order,order,de eigenlijke transportorder,start,stops_time_window.export_loc.start,,fpsl
+order,order,de eigenlijke transportorder,end,stops_time_window.export_loc.end,,fpsl
+order,order,de eigenlijke transportorder,_distance,_distance,complex object tbd,fpsl
+order,order,de eigenlijke transportorder,import_id,import_id,in case of combined order this indicates the id of the original import-only order.,fpsl
+order,order,de eigenlijke transportorder,export_id,export_id,in case of combined order this indicates the id of the original export-only order.,fpsl
+order,order,de eigenlijke transportorder,export_kms,export_kms,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,id,id,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,transport_company,transport_company,either single or double company name in case of a match (import and export company names).,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,date,date,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,trade,trade,"type of order, import export or combined in case of matches.",fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,stops_locations,stops_locations,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,origin,stops_locations.origin,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,name,stops_locations.origin.name,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,lat,stops_locations.origin.lat,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,lon,stops_locations.origin.lon,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,import_client,stops_locations.import_client,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,name,stops_locations.import_client.name,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,lat,stops_locations.import_client.lat,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,lon,stops_locations.import_client.lon,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,export_client,stops_locations.export_client,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,name,stops_locations.export_client.name,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,lat,stops_locations.export_client.lat,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,lon,stops_locations.export_client.lon,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,destination,stops_locations.destination,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,name,stops_locations.destination.name,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,lat,stops_locations.destination.lat,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,lon,stops_locations.destination.lon,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,container_type,container_type,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,container_owner,container_owner,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,stops_time_window,stops_time_window,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,pickup_loc,stops_time_window.pickup_loc,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,start,stops_time_window.pickup_loc.start,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,end,stops_time_window.pickup_loc.end,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,dropoff_loc,stops_time_window.dropoff_loc,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,start,stops_time_window.dropoff_loc.start,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,end,stops_time_window.dropoff_loc.end,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,import_loc,stops_time_window.import_loc,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,start,stops_time_window.import_loc.start,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,end,stops_time_window.import_loc.end,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,export_loc,stops_time_window.export_loc,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,start,stops_time_window.export_loc.start,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,end,stops_time_window.export_loc.end,,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,_distance,_distance,complex object tbd,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,import_id,import_id,in case of combined order this indicates the id of the original import-only order.,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,export_id,export_id,in case of combined order this indicates the id of the original export-only order.,fpsl
+ordernumber,order.ordernumber,order-identificatie zoals door de inzender gebruikt,export_kms,export_kms,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",id,id,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",transport_company,transport_company,either single or double company name in case of a match (import and export company names).,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",date,date,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",trade,trade,"type of order, import export or combined in case of matches.",fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",stops_locations,stops_locations,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",origin,stops_locations.origin,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",name,stops_locations.origin.name,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",lat,stops_locations.origin.lat,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",lon,stops_locations.origin.lon,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",import_client,stops_locations.import_client,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",name,stops_locations.import_client.name,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",lat,stops_locations.import_client.lat,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",lon,stops_locations.import_client.lon,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",export_client,stops_locations.export_client,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",name,stops_locations.export_client.name,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",lat,stops_locations.export_client.lat,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",lon,stops_locations.export_client.lon,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",destination,stops_locations.destination,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",name,stops_locations.destination.name,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",lat,stops_locations.destination.lat,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",lon,stops_locations.destination.lon,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",container_type,container_type,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",container_owner,container_owner,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",stops_time_window,stops_time_window,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",pickup_loc,stops_time_window.pickup_loc,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",start,stops_time_window.pickup_loc.start,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",end,stops_time_window.pickup_loc.end,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",dropoff_loc,stops_time_window.dropoff_loc,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",start,stops_time_window.dropoff_loc.start,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",end,stops_time_window.dropoff_loc.end,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",import_loc,stops_time_window.import_loc,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",start,stops_time_window.import_loc.start,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",end,stops_time_window.import_loc.end,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",export_loc,stops_time_window.export_loc,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",start,stops_time_window.export_loc.start,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",end,stops_time_window.export_loc.end,,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",_distance,_distance,complex object tbd,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",import_id,import_id,in case of combined order this indicates the id of the original import-only order.,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",export_id,export_id,in case of combined order this indicates the id of the original export-only order.,fpsl
+customerreference,order.customerreference,"externe referentie van de eindklant (po-nummer, boekingsreferentie oid)",export_kms,export_kms,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,id,id,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,transport_company,transport_company,either single or double company name in case of a match (import and export company names).,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,date,date,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,trade,trade,"type of order, import export or combined in case of matches.",fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,stops_locations,stops_locations,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,origin,stops_locations.origin,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,name,stops_locations.origin.name,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,lat,stops_locations.origin.lat,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,lon,stops_locations.origin.lon,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,import_client,stops_locations.import_client,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,name,stops_locations.import_client.name,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,lat,stops_locations.import_client.lat,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,lon,stops_locations.import_client.lon,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,export_client,stops_locations.export_client,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,name,stops_locations.export_client.name,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,lat,stops_locations.export_client.lat,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,lon,stops_locations.export_client.lon,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,destination,stops_locations.destination,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,name,stops_locations.destination.name,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,lat,stops_locations.destination.lat,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,lon,stops_locations.destination.lon,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,container_type,container_type,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,container_owner,container_owner,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,stops_time_window,stops_time_window,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,pickup_loc,stops_time_window.pickup_loc,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,start,stops_time_window.pickup_loc.start,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,end,stops_time_window.pickup_loc.end,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,dropoff_loc,stops_time_window.dropoff_loc,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,start,stops_time_window.dropoff_loc.start,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,end,stops_time_window.dropoff_loc.end,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,import_loc,stops_time_window.import_loc,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,start,stops_time_window.import_loc.start,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,end,stops_time_window.import_loc.end,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,export_loc,stops_time_window.export_loc,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,start,stops_time_window.export_loc.start,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,end,stops_time_window.export_loc.end,,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,_distance,_distance,complex object tbd,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,import_id,import_id,in case of combined order this indicates the id of the original import-only order.,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,export_id,export_id,in case of combined order this indicates the id of the original export-only order.,fpsl
+movementtype,order.movementtype,type beweging. import = container vanuit haven naar inland; export = container vanuit inland naar haven; shunt = verplaatsing tussen twee terminals/depots; reposition = lege container herpositioneren,export_kms,export_kms,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,id,id,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,transport_company,transport_company,either single or double company name in case of a match (import and export company names).,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,date,date,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,trade,trade,"type of order, import export or combined in case of matches.",fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,stops_locations,stops_locations,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,origin,stops_locations.origin,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,name,stops_locations.origin.name,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,lat,stops_locations.origin.lat,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,lon,stops_locations.origin.lon,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,import_client,stops_locations.import_client,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,name,stops_locations.import_client.name,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,lat,stops_locations.import_client.lat,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,lon,stops_locations.import_client.lon,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,export_client,stops_locations.export_client,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,name,stops_locations.export_client.name,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,lat,stops_locations.export_client.lat,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,lon,stops_locations.export_client.lon,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,destination,stops_locations.destination,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,name,stops_locations.destination.name,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,lat,stops_locations.destination.lat,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,lon,stops_locations.destination.lon,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,container_type,container_type,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,container_owner,container_owner,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,stops_time_window,stops_time_window,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,pickup_loc,stops_time_window.pickup_loc,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,start,stops_time_window.pickup_loc.start,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,end,stops_time_window.pickup_loc.end,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,dropoff_loc,stops_time_window.dropoff_loc,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,start,stops_time_window.dropoff_loc.start,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,end,stops_time_window.dropoff_loc.end,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,import_loc,stops_time_window.import_loc,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,start,stops_time_window.import_loc.start,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,end,stops_time_window.import_loc.end,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,export_loc,stops_time_window.export_loc,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,start,stops_time_window.export_loc.start,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,end,stops_time_window.export_loc.end,,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,_distance,_distance,complex object tbd,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,import_id,import_id,in case of combined order this indicates the id of the original import-only order.,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,export_id,export_id,in case of combined order this indicates the id of the original export-only order.,fpsl
+priority,order.priority,aflevervolgorde-indicatie voor de planner,export_kms,export_kms,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",id,id,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",transport_company,transport_company,either single or double company name in case of a match (import and export company names).,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",date,date,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",trade,trade,"type of order, import export or combined in case of matches.",fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",stops_locations,stops_locations,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",origin,stops_locations.origin,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",name,stops_locations.origin.name,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",lat,stops_locations.origin.lat,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",lon,stops_locations.origin.lon,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",import_client,stops_locations.import_client,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",name,stops_locations.import_client.name,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",lat,stops_locations.import_client.lat,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",lon,stops_locations.import_client.lon,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",export_client,stops_locations.export_client,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",name,stops_locations.export_client.name,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",lat,stops_locations.export_client.lat,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",lon,stops_locations.export_client.lon,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",destination,stops_locations.destination,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",name,stops_locations.destination.name,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",lat,stops_locations.destination.lat,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",lon,stops_locations.destination.lon,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",container_type,container_type,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",container_owner,container_owner,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",stops_time_window,stops_time_window,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",pickup_loc,stops_time_window.pickup_loc,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",start,stops_time_window.pickup_loc.start,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",end,stops_time_window.pickup_loc.end,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",dropoff_loc,stops_time_window.dropoff_loc,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",start,stops_time_window.dropoff_loc.start,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",end,stops_time_window.dropoff_loc.end,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",import_loc,stops_time_window.import_loc,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",start,stops_time_window.import_loc.start,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",end,stops_time_window.import_loc.end,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",export_loc,stops_time_window.export_loc,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",start,stops_time_window.export_loc.start,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",end,stops_time_window.export_loc.end,,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",_distance,_distance,complex object tbd,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",import_id,import_id,in case of combined order this indicates the id of the original import-only order.,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",export_id,export_id,in case of combined order this indicates the id of the original export-only order.,fpsl
+incoterm,order.incoterm,"incoterms 2020-code (bv. 'fca', 'dap', 'cif'). optioneel",export_kms,export_kms,,fpsl
+container,order.container,,id,id,,fpsl
+container,order.container,,transport_company,transport_company,either single or double company name in case of a match (import and export company names).,fpsl
+container,order.container,,date,date,,fpsl
+container,order.container,,trade,trade,"type of order, import export or combined in case of matches.",fpsl
+container,order.container,,stops_locations,stops_locations,,fpsl
+container,order.container,,origin,stops_locations.origin,,fpsl
+container,order.container,,name,stops_locations.origin.name,,fpsl
+container,order.container,,lat,stops_locations.origin.lat,,fpsl
+container,order.container,,lon,stops_locations.origin.lon,,fpsl
+container,order.container,,import_client,stops_locations.import_client,,fpsl
+container,order.container,,name,stops_locations.import_client.name,,fpsl
+container,order.container,,lat,stops_locations.import_client.lat,,fpsl
+container,order.container,,lon,stops_locations.import_client.lon,,fpsl
+container,order.container,,export_client,stops_locations.export_client,,fpsl
+container,order.container,,name,stops_locations.export_client.name,,fpsl
+container,order.container,,lat,stops_locations.export_client.lat,,fpsl
+container,order.container,,lon,stops_locations.export_client.lon,,fpsl
+container,order.container,,destination,stops_locations.destination,,fpsl
+container,order.container,,name,stops_locations.destination.name,,fpsl
+container,order.container,,lat,stops_locations.destination.lat,,fpsl
+container,order.container,,lon,stops_locations.destination.lon,,fpsl
+container,order.container,,container_type,container_type,,fpsl
+container,order.container,,container_owner,container_owner,,fpsl
+container,order.container,,stops_time_window,stops_time_window,,fpsl
+container,order.container,,pickup_loc,stops_time_window.pickup_loc,,fpsl
+container,order.container,,start,stops_time_window.pickup_loc.start,,fpsl
+container,order.container,,end,stops_time_window.pickup_loc.end,,fpsl
+container,order.container,,dropoff_loc,stops_time_window.dropoff_loc,,fpsl
+container,order.container,,start,stops_time_window.dropoff_loc.start,,fpsl
+container,order.container,,end,stops_time_window.dropoff_loc.end,,fpsl
+container,order.container,,import_loc,stops_time_window.import_loc,,fpsl
+container,order.container,,start,stops_time_window.import_loc.start,,fpsl
+container,order.container,,end,stops_time_window.import_loc.end,,fpsl
+container,order.container,,export_loc,stops_time_window.export_loc,,fpsl
+container,order.container,,start,stops_time_window.export_loc.start,,fpsl
+container,order.container,,end,stops_time_window.export_loc.end,,fpsl
+container,order.container,,_distance,_distance,complex object tbd,fpsl
+container,order.container,,import_id,import_id,in case of combined order this indicates the id of the original import-only order.,fpsl
+container,order.container,,export_id,export_id,in case of combined order this indicates the id of the original export-only order.,fpsl
+container,order.container,,export_kms,export_kms,,fpsl
+cargo,order.cargo,,id,id,,fpsl
+cargo,order.cargo,,transport_company,transport_company,either single or double company name in case of a match (import and export company names).,fpsl
+cargo,order.cargo,,date,date,,fpsl
+cargo,order.cargo,,trade,trade,"type of order, import export or combined in case of matches.",fpsl
+cargo,order.cargo,,stops_locations,stops_locations,,fpsl
+cargo,order.cargo,,origin,stops_locations.origin,,fpsl
+cargo,order.cargo,,name,stops_locations.origin.name,,fpsl
+cargo,order.cargo,,lat,stops_locations.origin.lat,,fpsl
+cargo,order.cargo,,lon,stops_locations.origin.lon,,fpsl
+cargo,order.cargo,,import_client,stops_locations.import_client,,fpsl
+cargo,order.cargo,,name,stops_locations.import_client.name,,fpsl
+cargo,order.cargo,,lat,stops_locations.import_client.lat,,fpsl
+cargo,order.cargo,,lon,stops_locations.import_client.lon,,fpsl
+cargo,order.cargo,,export_client,stops_locations.export_client,,fpsl
+cargo,order.cargo,,name,stops_locations.export_client.name,,fpsl
+cargo,order.cargo,,lat,stops_locations.export_client.lat,,fpsl
+cargo,order.cargo,,lon,stops_locations.export_client.lon,,fpsl
+cargo,order.cargo,,destination,stops_locations.destination,,fpsl
+cargo,order.cargo,,name,stops_locations.destination.name,,fpsl
+cargo,order.cargo,,lat,stops_locations.destination.lat,,fpsl
+cargo,order.cargo,,lon,stops_locations.destination.lon,,fpsl
+cargo,order.cargo,,container_type,container_type,,fpsl
+cargo,order.cargo,,container_owner,container_owner,,fpsl
+cargo,order.cargo,,stops_time_window,stops_time_window,,fpsl
+cargo,order.cargo,,pickup_loc,stops_time_window.pickup_loc,,fpsl
+cargo,order.cargo,,start,stops_time_window.pickup_loc.start,,fpsl
+cargo,order.cargo,,end,stops_time_window.pickup_loc.end,,fpsl
+cargo,order.cargo,,dropoff_loc,stops_time_window.dropoff_loc,,fpsl
+cargo,order.cargo,,start,stops_time_window.dropoff_loc.start,,fpsl
+cargo,order.cargo,,end,stops_time_window.dropoff_loc.end,,fpsl
+cargo,order.cargo,,import_loc,stops_time_window.import_loc,,fpsl
+cargo,order.cargo,,start,stops_time_window.import_loc.start,,fpsl
+cargo,order.cargo,,end,stops_time_window.import_loc.end,,fpsl
+cargo,order.cargo,,export_loc,stops_time_window.export_loc,,fpsl
+cargo,order.cargo,,start,stops_time_window.export_loc.start,,fpsl
+cargo,order.cargo,,end,stops_time_window.export_loc.end,,fpsl
+cargo,order.cargo,,_distance,_distance,complex object tbd,fpsl
+cargo,order.cargo,,import_id,import_id,in case of combined order this indicates the id of the original import-only order.,fpsl
+cargo,order.cargo,,export_id,export_id,in case of combined order this indicates the id of the original export-only order.,fpsl
+cargo,order.cargo,,export_kms,export_kms,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,id,id,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,transport_company,transport_company,either single or double company name in case of a match (import and export company names).,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,date,date,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,trade,trade,"type of order, import export or combined in case of matches.",fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,stops_locations,stops_locations,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,origin,stops_locations.origin,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,name,stops_locations.origin.name,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,lat,stops_locations.origin.lat,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,lon,stops_locations.origin.lon,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,import_client,stops_locations.import_client,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,name,stops_locations.import_client.name,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,lat,stops_locations.import_client.lat,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,lon,stops_locations.import_client.lon,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,export_client,stops_locations.export_client,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,name,stops_locations.export_client.name,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,lat,stops_locations.export_client.lat,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,lon,stops_locations.export_client.lon,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,destination,stops_locations.destination,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,name,stops_locations.destination.name,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,lat,stops_locations.destination.lat,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,lon,stops_locations.destination.lon,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,container_type,container_type,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,container_owner,container_owner,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,stops_time_window,stops_time_window,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,pickup_loc,stops_time_window.pickup_loc,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,start,stops_time_window.pickup_loc.start,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,end,stops_time_window.pickup_loc.end,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,dropoff_loc,stops_time_window.dropoff_loc,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,start,stops_time_window.dropoff_loc.start,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,end,stops_time_window.dropoff_loc.end,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,import_loc,stops_time_window.import_loc,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,start,stops_time_window.import_loc.start,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,end,stops_time_window.import_loc.end,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,export_loc,stops_time_window.export_loc,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,start,stops_time_window.export_loc.start,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,end,stops_time_window.export_loc.end,,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,_distance,_distance,complex object tbd,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,import_id,import_id,in case of combined order this indicates the id of the original import-only order.,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,export_id,export_id,in case of combined order this indicates the id of the original export-only order.,fpsl
+stops,order.stops,geordende lijst van stops in chronologische volgorde. bevat ten minste één load- en één unload-stop,export_kms,export_kms,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,id,id,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,transport_company,transport_company,either single or double company name in case of a match (import and export company names).,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,date,date,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,trade,trade,"type of order, import export or combined in case of matches.",fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,stops_locations,stops_locations,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,origin,stops_locations.origin,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,name,stops_locations.origin.name,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,lat,stops_locations.origin.lat,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,lon,stops_locations.origin.lon,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,import_client,stops_locations.import_client,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,name,stops_locations.import_client.name,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,lat,stops_locations.import_client.lat,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,lon,stops_locations.import_client.lon,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,export_client,stops_locations.export_client,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,name,stops_locations.export_client.name,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,lat,stops_locations.export_client.lat,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,lon,stops_locations.export_client.lon,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,destination,stops_locations.destination,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,name,stops_locations.destination.name,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,lat,stops_locations.destination.lat,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,lon,stops_locations.destination.lon,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,container_type,container_type,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,container_owner,container_owner,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,stops_time_window,stops_time_window,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,pickup_loc,stops_time_window.pickup_loc,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,start,stops_time_window.pickup_loc.start,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,end,stops_time_window.pickup_loc.end,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,dropoff_loc,stops_time_window.dropoff_loc,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,start,stops_time_window.dropoff_loc.start,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,end,stops_time_window.dropoff_loc.end,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,import_loc,stops_time_window.import_loc,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,start,stops_time_window.import_loc.start,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,end,stops_time_window.import_loc.end,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,export_loc,stops_time_window.export_loc,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,start,stops_time_window.export_loc.start,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,end,stops_time_window.export_loc.end,,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,_distance,_distance,complex object tbd,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,import_id,import_id,in case of combined order this indicates the id of the original import-only order.,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,export_id,export_id,in case of combined order this indicates the id of the original export-only order.,fpsl
+charges,order.charges,optionele lijst van vooraf overeengekomen toeslagen of kosten,export_kms,export_kms,,fpsl

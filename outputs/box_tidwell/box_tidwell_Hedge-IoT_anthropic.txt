@@ -1,0 +1,41 @@
+Box-Tidwell Test for Linearity: Hedge-IoT_anthropic
+================================================================================
+Testing variables: ['TH_scaled', 'CV_scaled', 'GR_scaled']
+
+Null Hypothesis: The relationship is linear
+Alternative Hypothesis: The relationship is non-linear
+
+================================================================================
+Overall Test Results:
+================================================================================
+Likelihood Ratio Test Statistic: 14.3672
+Degrees of Freedom: 3
+P-value: 0.002446
+Null Model Log-Likelihood: -42.6598
+Augmented Model Log-Likelihood: -35.4762
+
+================================================================================
+Individual Variable Results:
+================================================================================
+
+Variable: TH_scaled_log
+  Coefficient: -11.473353
+  Std Error: 3.707287
+  T-statistic: -3.0948
+  P-value: 0.001969
+
+Variable: CV_scaled_log
+  Coefficient: -1.358388
+  Std Error: 1.000211
+  T-statistic: -1.3581
+  P-value: 0.174432
+
+Variable: GR_scaled_log
+  Coefficient: -18.431104
+  Std Error: 12.424710
+  T-statistic: -1.4834
+  P-value: 0.137962
+
+================================================================================
+Interpretation:
+REJECT H0: Evidence of non-linear relationship

@@ -1,0 +1,41 @@
+Box-Tidwell Test for Linearity: fpsl_anthropic
+================================================================================
+Testing variables: ['TH_scaled', 'CV_scaled', 'GR_scaled']
+
+Null Hypothesis: The relationship is linear
+Alternative Hypothesis: The relationship is non-linear
+
+================================================================================
+Overall Test Results:
+================================================================================
+Likelihood Ratio Test Statistic: 3.5540
+Degrees of Freedom: 3
+P-value: 0.313826
+Null Model Log-Likelihood: -14.4760
+Augmented Model Log-Likelihood: -12.6990
+
+================================================================================
+Individual Variable Results:
+================================================================================
+
+Variable: TH_scaled_log
+  Coefficient: -5.493057
+  Std Error: 6.533858
+  T-statistic: -0.8407
+  P-value: 0.400512
+
+Variable: CV_scaled_log
+  Coefficient: -0.626202
+  Std Error: 1.231129
+  T-statistic: -0.5086
+  P-value: 0.611004
+
+Variable: GR_scaled_log
+  Coefficient: 105.743865
+  Std Error: 528.432565
+  T-statistic: 0.2001
+  P-value: 0.841396
+
+================================================================================
+Interpretation:
+FAIL TO REJECT H0: No evidence of non-linear relationship

@@ -1,0 +1,41 @@
+Box-Tidwell Test for Linearity: Hedge-IoT_mistral
+================================================================================
+Testing variables: ['TH_scaled', 'CV_scaled', 'GR_scaled']
+
+Null Hypothesis: The relationship is linear
+Alternative Hypothesis: The relationship is non-linear
+
+================================================================================
+Overall Test Results:
+================================================================================
+Likelihood Ratio Test Statistic: 22.3821
+Degrees of Freedom: 3
+P-value: 0.000054
+Null Model Log-Likelihood: -40.0246
+Augmented Model Log-Likelihood: -28.8335
+
+================================================================================
+Individual Variable Results:
+================================================================================
+
+Variable: TH_scaled_log
+  Coefficient: -17.904821
+  Std Error: 5.197625
+  T-statistic: -3.4448
+  P-value: 0.000571
+
+Variable: CV_scaled_log
+  Coefficient: -2.746078
+  Std Error: 1.177857
+  T-statistic: -2.3314
+  P-value: 0.019731
+
+Variable: GR_scaled_log
+  Coefficient: -21.412722
+  Std Error: 13.313686
+  T-statistic: -1.6083
+  P-value: 0.107764
+
+================================================================================
+Interpretation:
+REJECT H0: Evidence of non-linear relationship

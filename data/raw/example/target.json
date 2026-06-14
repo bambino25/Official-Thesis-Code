@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Target Schema",
+  "description": "Example target schema for testing",
+  "type": "object",
+  "properties": {
+    "state": {
+      "type": "string",
+      "description": "Current state of the equipment",
+      "format": "uri"
+    },
+    "equipment": {
+      "type": "object",
+      "description": "Equipment information",
+      "properties": {
+        "identifier": {
+          "type": "string",
+          "description": "Unique identifier for the equipment"
+        },
+        "measurement": {
+          "type": "object",
+          "description": "Environmental measurements",
+          "properties": {
+            "temp": {
+              "type": "number",
+              "description": "Temperature reading",
+              "unit": "Celsius"
+            },
+            "moisture": {
+              "type": "number",
+              "description": "Humidity level",
+              "unit": "percent"
+            }
+          }
+        }
+      }
+    },
+    "appliesTo": {
+      "type": "array",
+      "description": "Products this applies to",
+      "items": {
+        "type": "object",
+        "properties": {
+          "compliance_info": {
+            "type": "string",
+            "description": "Compliance information",
+            "format": "uri-reference"
+          }
+        }
+      }
+    }
+  }
+}

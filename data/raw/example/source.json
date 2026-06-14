@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Source Schema",
+  "description": "Example source schema for testing",
+  "type": "object",
+  "properties": {
+    "status": {
+      "type": "string",
+      "description": "Current status of the device",
+      "format": "uri-reference"
+    },
+    "device": {
+      "type": "object",
+      "description": "Device information",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the device"
+        },
+        "sensor": {
+          "type": "object",
+          "description": "Sensor measurements",
+          "properties": {
+            "temperature": {
+              "type": "number",
+              "description": "Ambient temperature in Celsius",
+              "unit": "C"
+            },
+            "humidity": {
+              "type": "number",
+              "description": "Relative humidity percentage",
+              "unit": "%"
+            }
+          }
+        }
+      }
+    },
+    "appliesToProduct": {
+      "type": "array",
+      "description": "Products this applies to",
+      "items": {
+        "type": "object",
+        "properties": {
+          "Has_compliance_information": {
+            "type": "string",
+            "description": "Compliance information",
+            "format": "uri-reference"
+          }
+        }
+      }
+    }
+  }
+}

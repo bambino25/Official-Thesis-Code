@@ -1,0 +1,3 @@
+scenario,schema_type,total_attributes,min_depth,max_depth,avg_depth,attributes_with_description,description_coverage_pct
+Hedge-IoT,source,53,0,4,2.94,0,0.0
+Hedge-IoT,target,11,0,3,1.83,0,0.0

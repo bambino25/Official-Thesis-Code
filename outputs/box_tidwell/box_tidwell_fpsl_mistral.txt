@@ -1,0 +1,41 @@
+Box-Tidwell Test for Linearity: fpsl_mistral
+================================================================================
+Testing variables: ['TH_scaled', 'CV_scaled', 'GR_scaled']
+
+Null Hypothesis: The relationship is linear
+Alternative Hypothesis: The relationship is non-linear
+
+================================================================================
+Overall Test Results:
+================================================================================
+Likelihood Ratio Test Statistic: 11.6364
+Degrees of Freedom: 3
+P-value: 0.008738
+Null Model Log-Likelihood: -54.8162
+Augmented Model Log-Likelihood: -48.9980
+
+================================================================================
+Individual Variable Results:
+================================================================================
+
+Variable: TH_scaled_log
+  Coefficient: 0.260227
+  Std Error: 0.855963
+  T-statistic: 0.3040
+  P-value: 0.761115
+
+Variable: CV_scaled_log
+  Coefficient: 1.393687
+  Std Error: 0.652774
+  T-statistic: 2.1350
+  P-value: 0.032759
+
+Variable: GR_scaled_log
+  Coefficient: 41.585925
+  Std Error: 17.656481
+  T-statistic: 2.3553
+  P-value: 0.018509
+
+================================================================================
+Interpretation:
+REJECT H0: Evidence of non-linear relationship

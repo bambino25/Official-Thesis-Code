@@ -1,0 +1,41 @@
+Box-Tidwell Test for Linearity: CIRPASS_openai
+================================================================================
+Testing variables: ['TH_scaled', 'CV_scaled', 'GR_scaled']
+
+Null Hypothesis: The relationship is linear
+Alternative Hypothesis: The relationship is non-linear
+
+================================================================================
+Overall Test Results:
+================================================================================
+Likelihood Ratio Test Statistic: 6.0679
+Degrees of Freedom: 3
+P-value: 0.108352
+Null Model Log-Likelihood: -223.6085
+Augmented Model Log-Likelihood: -220.5746
+
+================================================================================
+Individual Variable Results:
+================================================================================
+
+Variable: TH_scaled_log
+  Coefficient: -0.317592
+  Std Error: 0.471143
+  T-statistic: -0.6741
+  P-value: 0.500255
+
+Variable: CV_scaled_log
+  Coefficient: 0.556320
+  Std Error: 0.290799
+  T-statistic: 1.9131
+  P-value: 0.055738
+
+Variable: GR_scaled_log
+  Coefficient: -0.517168
+  Std Error: 0.386869
+  T-statistic: -1.3368
+  P-value: 0.181287
+
+================================================================================
+Interpretation:
+FAIL TO REJECT H0: No evidence of non-linear relationship

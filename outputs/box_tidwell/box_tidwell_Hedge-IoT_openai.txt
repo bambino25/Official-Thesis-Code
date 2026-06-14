@@ -1,0 +1,41 @@
+Box-Tidwell Test for Linearity: Hedge-IoT_openai
+================================================================================
+Testing variables: ['TH_scaled', 'CV_scaled', 'GR_scaled']
+
+Null Hypothesis: The relationship is linear
+Alternative Hypothesis: The relationship is non-linear
+
+================================================================================
+Overall Test Results:
+================================================================================
+Likelihood Ratio Test Statistic: 19.6378
+Degrees of Freedom: 3
+P-value: 0.000202
+Null Model Log-Likelihood: -45.7068
+Augmented Model Log-Likelihood: -35.8878
+
+================================================================================
+Individual Variable Results:
+================================================================================
+
+Variable: TH_scaled_log
+  Coefficient: -15.840898
+  Std Error: 4.207681
+  T-statistic: -3.7648
+  P-value: 0.000167
+
+Variable: CV_scaled_log
+  Coefficient: -1.489358
+  Std Error: 0.863873
+  T-statistic: -1.7240
+  P-value: 0.084699
+
+Variable: GR_scaled_log
+  Coefficient: -8.948898
+  Std Error: 10.351215
+  T-statistic: -0.8645
+  P-value: 0.387299
+
+================================================================================
+Interpretation:
+REJECT H0: Evidence of non-linear relationship

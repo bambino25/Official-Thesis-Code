@@ -1,0 +1,10 @@
+model,original_positive,original_negative,original_total,undersampled_positive,undersampled_negative,undersampled_total
+CIRPASS_mistral,84,1904,1988,84,380,464
+CIRPASS_openai,91,1897,1988,91,379,470
+CIRPASS_anthropic,40,1948,1988,40,389,429
+Hedge-IoT_mistral,28,555,583,28,110,138
+Hedge-IoT_openai,34,549,583,34,109,143
+Hedge-IoT_anthropic,23,560,583,23,111,134
+fpsl_mistral,23,577,600,23,115,138
+fpsl_openai,24,576,600,24,115,139
+fpsl_anthropic,4,596,600,4,119,123

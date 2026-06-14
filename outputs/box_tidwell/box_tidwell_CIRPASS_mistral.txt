@@ -1,0 +1,41 @@
+Box-Tidwell Test for Linearity: CIRPASS_mistral
+================================================================================
+Testing variables: ['TH_scaled', 'CV_scaled', 'GR_scaled']
+
+Null Hypothesis: The relationship is linear
+Alternative Hypothesis: The relationship is non-linear
+
+================================================================================
+Overall Test Results:
+================================================================================
+Likelihood Ratio Test Statistic: 1.9985
+Degrees of Freedom: 3
+P-value: 0.572713
+Null Model Log-Likelihood: -218.0318
+Augmented Model Log-Likelihood: -217.0325
+
+================================================================================
+Individual Variable Results:
+================================================================================
+
+Variable: TH_scaled_log
+  Coefficient: -0.146450
+  Std Error: 0.355903
+  T-statistic: -0.4115
+  P-value: 0.680714
+
+Variable: CV_scaled_log
+  Coefficient: 0.064204
+  Std Error: 0.300056
+  T-statistic: 0.2140
+  P-value: 0.830569
+
+Variable: GR_scaled_log
+  Coefficient: -0.449868
+  Std Error: 0.349240
+  T-statistic: -1.2881
+  P-value: 0.197699
+
+================================================================================
+Interpretation:
+FAIL TO REJECT H0: No evidence of non-linear relationship

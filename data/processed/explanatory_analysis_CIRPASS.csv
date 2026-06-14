@@ -1,0 +1,3 @@
+scenario,schema_type,total_attributes,min_depth,max_depth,avg_depth,attributes_with_description,description_coverage_pct
+CIRPASS,source,28,0,1,0.97,28,100.0
+CIRPASS,target,71,0,4,2.51,2,2.82

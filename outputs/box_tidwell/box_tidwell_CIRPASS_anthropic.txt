@@ -1,0 +1,41 @@
+Box-Tidwell Test for Linearity: CIRPASS_anthropic
+================================================================================
+Testing variables: ['TH_scaled', 'CV_scaled', 'GR_scaled']
+
+Null Hypothesis: The relationship is linear
+Alternative Hypothesis: The relationship is non-linear
+
+================================================================================
+Overall Test Results:
+================================================================================
+Likelihood Ratio Test Statistic: 14.1594
+Degrees of Freedom: 3
+P-value: 0.002696
+Null Model Log-Likelihood: -123.0047
+Augmented Model Log-Likelihood: -115.9250
+
+================================================================================
+Individual Variable Results:
+================================================================================
+
+Variable: TH_scaled_log
+  Coefficient: -4.261943
+  Std Error: 1.515348
+  T-statistic: -2.8125
+  P-value: 0.004916
+
+Variable: CV_scaled_log
+  Coefficient: 0.479393
+  Std Error: 0.406802
+  T-statistic: 1.1784
+  P-value: 0.238620
+
+Variable: GR_scaled_log
+  Coefficient: -1.014802
+  Std Error: 0.653272
+  T-statistic: -1.5534
+  P-value: 0.120324
+
+================================================================================
+Interpretation:
+REJECT H0: Evidence of non-linear relationship

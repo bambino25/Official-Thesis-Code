@@ -1,0 +1,41 @@
+Box-Tidwell Test for Linearity: fpsl_openai
+================================================================================
+Testing variables: ['TH_scaled', 'CV_scaled', 'GR_scaled']
+
+Null Hypothesis: The relationship is linear
+Alternative Hypothesis: The relationship is non-linear
+
+================================================================================
+Overall Test Results:
+================================================================================
+Likelihood Ratio Test Statistic: 7.5453
+Degrees of Freedom: 3
+P-value: 0.056405
+Null Model Log-Likelihood: -54.9722
+Augmented Model Log-Likelihood: -51.1995
+
+================================================================================
+Individual Variable Results:
+================================================================================
+
+Variable: TH_scaled_log
+  Coefficient: -0.812092
+  Std Error: 0.924708
+  T-statistic: -0.8782
+  P-value: 0.379827
+
+Variable: CV_scaled_log
+  Coefficient: 1.193607
+  Std Error: 0.583982
+  T-statistic: 2.0439
+  P-value: 0.040962
+
+Variable: GR_scaled_log
+  Coefficient: 8.076150
+  Std Error: 15.851067
+  T-statistic: 0.5095
+  P-value: 0.610400
+
+================================================================================
+Interpretation:
+FAIL TO REJECT H0: No evidence of non-linear relationship

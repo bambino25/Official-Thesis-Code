@@ -1,0 +1,112 @@
+2026-06-11 08:12:23,177 - __main__ - [34mINFO[0m - Loading /Users/leopold/Documents/JADS/4. Semester/Thesis/RQ1 new/outputs/step3_labeled_pairs_CIRPASS.csv
+2026-06-11 08:12:23,192 - __main__ - [34mINFO[0m -   Loaded 336 pairs for CIRPASS
+2026-06-11 08:12:23,193 - __main__ - [34mINFO[0m - Loading /Users/leopold/Documents/JADS/4. Semester/Thesis/RQ1 new/outputs/step3_labeled_pairs_Hedge-IoT.csv
+2026-06-11 08:12:23,193 - __main__ - [34mINFO[0m -   Loaded 159 pairs for Hedge-IoT
+2026-06-11 08:12:23,193 - __main__ - [34mINFO[0m - Loading /Users/leopold/Documents/JADS/4. Semester/Thesis/RQ1 new/outputs/step3_labeled_pairs_fpsl.csv
+2026-06-11 08:12:23,195 - __main__ - [34mINFO[0m -   Loaded 600 pairs for fpsl
+2026-06-11 08:12:23,195 - __main__ - [34mINFO[0m - Using features: ['TH'] (CV not available, GR excluded from model)
+2026-06-11 08:12:23,195 - __main__ - [34mINFO[0m - 
+Fitting models for CIRPASS
+2026-06-11 08:12:23,196 - __main__ - [34mINFO[0m -   Fitting model for mistral...
+2026-06-11 08:12:23,198 - modeling.regression - [34mINFO[0m - Fitting model for y_mistral with 336 observations
+2026-06-11 08:12:23,217 - modeling.validation - [33mWARNING[0m - Could not compute VIF: zero-size array to reduction operation maximum which has no identity
+2026-06-11 08:12:23,218 - __main__ - [34mINFO[0m -     Model fitted successfully
+2026-06-11 08:12:23,218 - __main__ - [34mINFO[0m -     McFadden R²: 0.0001
+2026-06-11 08:12:23,218 - __main__ - [34mINFO[0m -     LLR p-value: 0.9611
+2026-06-11 08:12:23,218 - __main__ - [34mINFO[0m -     Significant predictors: []
+2026-06-11 08:12:23,218 - __main__ - [34mINFO[0m -   Fitting model for anthropic...
+2026-06-11 08:12:23,218 - modeling.regression - [34mINFO[0m - Fitting model for y_anthropic with 336 observations
+2026-06-11 08:12:23,222 - modeling.validation - [33mWARNING[0m - Could not compute VIF: zero-size array to reduction operation maximum which has no identity
+2026-06-11 08:12:23,223 - __main__ - [34mINFO[0m -     Model fitted successfully
+2026-06-11 08:12:23,223 - __main__ - [34mINFO[0m -     McFadden R²: 0.1262
+2026-06-11 08:12:23,223 - __main__ - [34mINFO[0m -     LLR p-value: 0.0375
+2026-06-11 08:12:23,223 - __main__ - [34mINFO[0m -     Significant predictors: ['TH']
+2026-06-11 08:12:23,223 - __main__ - [34mINFO[0m -   Fitting model for openai...
+2026-06-11 08:12:23,223 - modeling.regression - [34mINFO[0m - Fitting model for y_openai with 336 observations
+2026-06-11 08:12:23,227 - modeling.validation - [33mWARNING[0m - Could not compute VIF: zero-size array to reduction operation maximum which has no identity
+2026-06-11 08:12:23,227 - __main__ - [34mINFO[0m -     Model fitted successfully
+2026-06-11 08:12:23,227 - __main__ - [34mINFO[0m -     McFadden R²: 0.0149
+2026-06-11 08:12:23,227 - __main__ - [34mINFO[0m -     LLR p-value: 0.2464
+2026-06-11 08:12:23,227 - __main__ - [34mINFO[0m -     Significant predictors: []
+2026-06-11 08:12:23,227 - __main__ - [34mINFO[0m - 
+Fitting models for Hedge-IoT
+2026-06-11 08:12:23,227 - __main__ - [34mINFO[0m -   Fitting model for mistral...
+2026-06-11 08:12:23,227 - modeling.regression - [34mINFO[0m - Fitting model for y_mistral with 159 observations
+2026-06-11 08:12:23,232 - modeling.validation - [33mWARNING[0m - Could not compute VIF: zero-size array to reduction operation maximum which has no identity
+2026-06-11 08:12:23,233 - __main__ - [34mINFO[0m -     Model fitted successfully
+2026-06-11 08:12:23,233 - __main__ - [34mINFO[0m -     McFadden R²: 0.7715
+2026-06-11 08:12:23,233 - __main__ - [34mINFO[0m -     LLR p-value: 0.0022
+2026-06-11 08:12:23,233 - __main__ - [34mINFO[0m -     Significant predictors: []
+2026-06-11 08:12:23,233 - __main__ - [34mINFO[0m -   Fitting model for anthropic...
+2026-06-11 08:12:23,233 - modeling.regression - [34mINFO[0m - Fitting model for y_anthropic with 159 observations
+2026-06-11 08:12:23,237 - modeling.validation - [33mWARNING[0m - Could not compute VIF: zero-size array to reduction operation maximum which has no identity
+2026-06-11 08:12:23,237 - __main__ - [34mINFO[0m -     Model fitted successfully
+2026-06-11 08:12:23,237 - __main__ - [34mINFO[0m -     McFadden R²: 0.1128
+2026-06-11 08:12:23,237 - __main__ - [34mINFO[0m -     LLR p-value: 0.1196
+2026-06-11 08:12:23,237 - __main__ - [34mINFO[0m -     Significant predictors: []
+2026-06-11 08:12:23,237 - __main__ - [34mINFO[0m -   Fitting model for openai...
+2026-06-11 08:12:23,237 - modeling.regression - [34mINFO[0m - Fitting model for y_openai with 159 observations
+2026-06-11 08:12:23,242 - modeling.validation - [33mWARNING[0m - Could not compute VIF: zero-size array to reduction operation maximum which has no identity
+2026-06-11 08:12:23,242 - __main__ - [34mINFO[0m -     Model fitted successfully
+2026-06-11 08:12:23,242 - __main__ - [34mINFO[0m -     McFadden R²: 0.1128
+2026-06-11 08:12:23,242 - __main__ - [34mINFO[0m -     LLR p-value: 0.1196
+2026-06-11 08:12:23,242 - __main__ - [34mINFO[0m -     Significant predictors: []
+2026-06-11 08:12:23,242 - __main__ - [34mINFO[0m - 
+Fitting models for fpsl
+2026-06-11 08:12:23,242 - __main__ - [34mINFO[0m -   Fitting model for mistral...
+2026-06-11 08:12:23,242 - modeling.regression - [34mINFO[0m - Fitting model for y_mistral with 600 observations
+2026-06-11 08:12:23,249 - modeling.validation - [33mWARNING[0m - Could not compute VIF: zero-size array to reduction operation maximum which has no identity
+2026-06-11 08:12:23,249 - __main__ - [34mINFO[0m -     Model fitted successfully
+2026-06-11 08:12:23,249 - __main__ - [34mINFO[0m -     McFadden R²: 0.0543
+2026-06-11 08:12:23,249 - __main__ - [34mINFO[0m -     LLR p-value: 0.0091
+2026-06-11 08:12:23,249 - __main__ - [34mINFO[0m -     Significant predictors: []
+2026-06-11 08:12:23,249 - __main__ - [34mINFO[0m -   Fitting model for anthropic...
+2026-06-11 08:12:23,249 - modeling.regression - [34mINFO[0m - Fitting model for y_anthropic with 600 observations
+2026-06-11 08:12:23,254 - modeling.validation - [33mWARNING[0m - Could not compute VIF: zero-size array to reduction operation maximum which has no identity
+2026-06-11 08:12:23,255 - __main__ - [34mINFO[0m -     Model fitted successfully
+2026-06-11 08:12:23,255 - __main__ - [34mINFO[0m -     McFadden R²: 0.0034
+2026-06-11 08:12:23,255 - __main__ - [34mINFO[0m -     LLR p-value: 0.6844
+2026-06-11 08:12:23,255 - __main__ - [34mINFO[0m -     Significant predictors: []
+2026-06-11 08:12:23,255 - __main__ - [34mINFO[0m -   Fitting model for openai...
+2026-06-11 08:12:23,255 - modeling.regression - [34mINFO[0m - Fitting model for y_openai with 600 observations
+2026-06-11 08:12:23,259 - modeling.validation - [33mWARNING[0m - Could not compute VIF: zero-size array to reduction operation maximum which has no identity
+2026-06-11 08:12:23,260 - __main__ - [34mINFO[0m -     Model fitted successfully
+2026-06-11 08:12:23,260 - __main__ - [34mINFO[0m -     McFadden R²: 0.0009
+2026-06-11 08:12:23,260 - __main__ - [34mINFO[0m -     LLR p-value: 0.6997
+2026-06-11 08:12:23,260 - __main__ - [34mINFO[0m -     Significant predictors: []
+2026-06-11 08:12:23,260 - __main__ - [34mINFO[0m - 
+================================================================================
+2026-06-11 08:12:23,260 - __main__ - [34mINFO[0m - Results Consolidation
+2026-06-11 08:12:23,260 - __main__ - [34mINFO[0m - ================================================================================
+2026-06-11 08:12:23,260 - modeling.results - [33mWARNING[0m - Feature CV not found in coefficients for CIRPASS_mistral
+2026-06-11 08:12:23,260 - modeling.results - [33mWARNING[0m - Feature GR not found in coefficients for CIRPASS_mistral
+2026-06-11 08:12:23,260 - modeling.results - [33mWARNING[0m - Feature CV not found in coefficients for CIRPASS_anthropic
+2026-06-11 08:12:23,260 - modeling.results - [33mWARNING[0m - Feature GR not found in coefficients for CIRPASS_anthropic
+2026-06-11 08:12:23,260 - modeling.results - [33mWARNING[0m - Feature CV not found in coefficients for CIRPASS_openai
+2026-06-11 08:12:23,260 - modeling.results - [33mWARNING[0m - Feature GR not found in coefficients for CIRPASS_openai
+2026-06-11 08:12:23,260 - modeling.results - [33mWARNING[0m - Feature CV not found in coefficients for Hedge-IoT_mistral
+2026-06-11 08:12:23,260 - modeling.results - [33mWARNING[0m - Feature GR not found in coefficients for Hedge-IoT_mistral
+2026-06-11 08:12:23,260 - modeling.results - [33mWARNING[0m - Feature CV not found in coefficients for Hedge-IoT_anthropic
+2026-06-11 08:12:23,260 - modeling.results - [33mWARNING[0m - Feature GR not found in coefficients for Hedge-IoT_anthropic
+2026-06-11 08:12:23,260 - modeling.results - [33mWARNING[0m - Feature CV not found in coefficients for Hedge-IoT_openai
+2026-06-11 08:12:23,260 - modeling.results - [33mWARNING[0m - Feature GR not found in coefficients for Hedge-IoT_openai
+2026-06-11 08:12:23,260 - modeling.results - [33mWARNING[0m - Feature CV not found in coefficients for fpsl_mistral
+2026-06-11 08:12:23,260 - modeling.results - [33mWARNING[0m - Feature GR not found in coefficients for fpsl_mistral
+2026-06-11 08:12:23,260 - modeling.results - [33mWARNING[0m - Feature CV not found in coefficients for fpsl_anthropic
+2026-06-11 08:12:23,260 - modeling.results - [33mWARNING[0m - Feature GR not found in coefficients for fpsl_anthropic
+2026-06-11 08:12:23,260 - modeling.results - [33mWARNING[0m - Feature CV not found in coefficients for fpsl_openai
+2026-06-11 08:12:23,260 - modeling.results - [33mWARNING[0m - Feature GR not found in coefficients for fpsl_openai
+2026-06-11 08:12:23,263 - modeling.results - [34mINFO[0m - Saved results to: outputs/results.csv
+2026-06-11 08:12:23,264 - modeling.results - [34mINFO[0m - Saved model summary to: outputs/summary_CIRPASS_mistral.txt
+2026-06-11 08:12:23,266 - modeling.results - [34mINFO[0m - Saved model summary to: outputs/summary_CIRPASS_anthropic.txt
+2026-06-11 08:12:23,267 - modeling.results - [34mINFO[0m - Saved model summary to: outputs/summary_CIRPASS_openai.txt
+2026-06-11 08:12:23,268 - modeling.results - [34mINFO[0m - Saved model summary to: outputs/summary_Hedge-IoT_mistral.txt
+2026-06-11 08:12:23,269 - modeling.results - [34mINFO[0m - Saved model summary to: outputs/summary_Hedge-IoT_anthropic.txt
+2026-06-11 08:12:23,270 - modeling.results - [34mINFO[0m - Saved model summary to: outputs/summary_Hedge-IoT_openai.txt
+2026-06-11 08:12:23,271 - modeling.results - [34mINFO[0m - Saved model summary to: outputs/summary_fpsl_mistral.txt
+2026-06-11 08:12:23,272 - modeling.results - [34mINFO[0m - Saved model summary to: outputs/summary_fpsl_anthropic.txt
+2026-06-11 08:12:23,273 - modeling.results - [34mINFO[0m - Saved model summary to: outputs/summary_fpsl_openai.txt
+2026-06-11 08:12:23,273 - modeling.results - [34mINFO[0m - Saved all results
+2026-06-11 08:12:23,273 - __main__ - [34mINFO[0m - Results saved successfully to outputs/results.csv
+2026-06-11 08:12:23,273 - __main__ - [34mINFO[0m - 
+Done!

@@ -1,0 +1,37 @@
+# Core dependencies
+pandas>=1.3.0
+numpy>=1.20.0
+scipy>=1.7.0
+
+# Statistical modeling
+statsmodels>=0.12.0
+
+# NLP and embeddings
+transformers>=4.0.0
+torch>=1.9.0
+
+# String distance
+python-Levenshtein>=0.12.0
+
+# Utilities
+scikit-learn>=0.24.0
+
+# Environment variables
+python-dotenv>=0.19.0
+
+# LangChain for LLM API calls
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-mistralai>=0.1.0
+langchain-openai>=0.1.0
+langchain-anthropic>=0.1.0
+
+# Progress bars
+tqdm>=4.64.0
+
+# Concurrent execution (standard library, but noted for clarity)
+# concurrent.futures is part of Python standard library
+
+# Visualization
+matplotlib>=3.4.0
+seaborn>=0.11.0
