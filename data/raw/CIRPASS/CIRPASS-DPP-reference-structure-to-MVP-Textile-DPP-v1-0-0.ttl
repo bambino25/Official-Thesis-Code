@@ -1,0 +1,243 @@
+@prefix sssom: <https://w3id.org/sssom/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix semapv: <https://w3id.org/semapv/vocab/> .
+@prefix sth: <https://ns.semantic-treehouse.nl/metadata/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+
+<https://dpp.vocabulary-hub.eu/mapping/MessageMappingSpec_574703a2-db6d-47d6-bc27-9860ae8e19c0>
+  a sssom:MappingSet ;
+  owl:versionInfo "1.0.0" ;
+  owl:versionIRI <https://dpp.vocabulary-hub.eu/specification/-/version/MessageMapping_8ca3c719-840a-4c72-8283-813036e50e0a> ;
+  dcterms:title "CIRPASS DPP reference structure to MVP Textile DPP" ;
+  sssom:mapping_set_title "CIRPASS DPP reference structure to MVP Textile DPP" ;
+  dcterms:description "" ;
+  sssom:mapping_set_description "" ;
+  dcterms:identifier <https://dpp.vocabulary-hub.eu/specification/-/version/MessageMapping_8ca3c719-840a-4c72-8283-813036e50e0a> ;
+  sssom:mapping_set_id <https://dpp.vocabulary-hub.eu/specification/-/version/MessageMapping_8ca3c719-840a-4c72-8283-813036e50e0a> ;
+  sssom:mapping_date "2026-04-09"^^xsd:date ;
+  sssom:subject_source <https://dpp.vocabulary-hub.eu/specification/-/version/MessageModelVersion_66d3e476-87fa-4fb0-85f9-7db32f0800b7> ;
+  sssom:target_source <https://dpp.vocabulary-hub.eu/specification/-/version/MessageModelVersion_46c26f2c-e908-42a0-8aa5-95bf5c667033> ;
+  sssom:mapping_tool <https://www.semantic-treehouse.nl> ;
+  sssom:sssom_version "1.1" ;
+  rdfs:comment "When mapping predicate is not set explicitly, the default value is: skos:relatedMatch", "When mapping justification is not set explicitly, the default value is: manualCuration" ;
+  sssom:mappings <https://dpp.vocabulary-hub.eu/mapping/ElementMapping_11411bf2-ecef-47ed-aacb-d032430e0814>, <https://dpp.vocabulary-hub.eu/mapping/ElementMapping_27c4317d-dd0d-4c53-a166-b5114df650cf>, <https://dpp.vocabulary-hub.eu/mapping/ElementMapping_39affd30-d4e4-438a-b2d9-be784787a995>, <https://dpp.vocabulary-hub.eu/mapping/ElementMapping_59261b03-5650-43d9-be95-4b12625151c5>, <https://dpp.vocabulary-hub.eu/mapping/ElementMapping_62caedb9-824c-4090-86d3-16bb36fb3b81>, <https://dpp.vocabulary-hub.eu/mapping/ElementMapping_80ca2c2d-6c48-495f-8590-9127e28c9445>, <https://dpp.vocabulary-hub.eu/mapping/ElementMapping_8a5a378c-276d-42b3-8972-8739e5c2532b>, <https://dpp.vocabulary-hub.eu/mapping/ElementMapping_97064544-bfa6-4f6e-881c-064e602355fa>, <https://dpp.vocabulary-hub.eu/mapping/ElementMapping_9b7a9d60-0701-4e61-bb54-da31e8beb2de>, <https://dpp.vocabulary-hub.eu/mapping/ElementMapping_bad05628-2c5b-4458-9a4a-750d15e8b09b>, <https://dpp.vocabulary-hub.eu/mapping/ElementMapping_f12328af-84fb-495f-9fb7-f790249de36c> .
+
+<https://dpp.vocabulary-hub.eu/mapping/ElementMapping_11411bf2-ecef-47ed-aacb-d032430e0814>
+  a sssom:Mapping ;
+  owl:annotatedSource <urn:cirpass2:eudpp#DigitalProductPassport/appliesToProduct/uniqueProductID> ;
+  sssom:subject_label "Digital Product Passport/ product/Unique product identifier" ;
+  owl:annotatedTarget <urn:kezzler:textiledpp#TextileDPP/productId> ;
+  sssom:object_label "TextileDPP/productId" ;
+  owl:annotatedProperty skos:relatedMatch ;
+  sssom:mapping_justification semapv:ManualMappingCuration ;
+  owl:versionInfo "final" .
+
+<urn:cirpass2:eudpp#DigitalProductPassport/appliesToProduct/uniqueProductID>
+  sth:pathFromRoot "DigitalProductPassport/appliesToProduct/uniqueProductID" ;
+  sh:class [ ] ;
+  sth:property <http://dpp.taltech.ee/EUDPP#uniqueProductID> .
+
+<urn:kezzler:textiledpp#TextileDPP/productId>
+  sth:pathFromRoot "TextileDPP/productId" ;
+  sh:datatype xsd:anyURI ;
+  sth:property <urn:productId> .
+
+<https://dpp.vocabulary-hub.eu/mapping/ElementMapping_27c4317d-dd0d-4c53-a166-b5114df650cf>
+  a sssom:Mapping ;
+  owl:annotatedSource <urn:cirpass2:eudpp#DigitalProductPassport/facilityID> ;
+  sssom:subject_label "Digital Product Passport/Unique facility identifier" ;
+  owl:annotatedTarget <urn:kezzler:textiledpp#TextileDPP/facilityIdentifier> ;
+  sssom:object_label "TextileDPP/facilityIdentifier" ;
+  owl:annotatedProperty skos:relatedMatch ;
+  sssom:mapping_justification semapv:ManualMappingCuration ;
+  owl:versionInfo "final" .
+
+<urn:cirpass2:eudpp#DigitalProductPassport/facilityID>
+  sth:pathFromRoot "DigitalProductPassport/facilityID" ;
+  sh:datatype xsd:string ;
+  sth:property <http://dpp.taltech.ee/EUDPP#facilityID> .
+
+<urn:kezzler:textiledpp#TextileDPP/facilityIdentifier>
+  sth:pathFromRoot "TextileDPP/facilityIdentifier" ;
+  sh:datatype xsd:string ;
+  sth:property <urn:facilityIdentifier> .
+
+<https://dpp.vocabulary-hub.eu/mapping/ElementMapping_39affd30-d4e4-438a-b2d9-be784787a995>
+  a sssom:Mapping ;
+  owl:annotatedSource <urn:cirpass2:eudpp#DigitalProductPassport/appliesToProduct/hasEconomicOperator/actorName> ;
+  sssom:subject_label "Digital Product Passport/Applies to product/Has economic operator/Actor name" ;
+  owl:annotatedTarget <urn:kezzler:textiledpp#TextileDPP/operatorName> ;
+  sssom:object_label "TextileDPP/operatorName" ;
+  owl:annotatedProperty skos:relatedMatch ;
+  sssom:mapping_justification semapv:ManualMappingCuration ;
+  owl:versionInfo "final" .
+
+<urn:cirpass2:eudpp#DigitalProductPassport/appliesToProduct/hasEconomicOperator/actorName>
+  sth:pathFromRoot "DigitalProductPassport/appliesToProduct/hasEconomicOperator/actorName" ;
+  sh:datatype xsd:string ;
+  sth:property <http://dpp.taltech.ee/EUDPP#actorName> .
+
+<urn:kezzler:textiledpp#TextileDPP/operatorName>
+  sth:pathFromRoot "TextileDPP/operatorName" ;
+  sh:datatype xsd:string ;
+  sth:property <urn:operatorName> .
+
+<https://dpp.vocabulary-hub.eu/mapping/ElementMapping_59261b03-5650-43d9-be95-4b12625151c5>
+  a sssom:Mapping ;
+  owl:annotatedSource <urn:cirpass2:eudpp#DigitalProductPassport/appliesToProduct/hasManufacturer/actorName> ;
+  sssom:subject_label "Digital Product Passport/Applies to product/Has manufacturer/Actor name" ;
+  owl:annotatedTarget <urn:kezzler:textiledpp#TextileDPP/brandName> ;
+  sssom:object_label "TextileDPP/brandName" ;
+  owl:annotatedProperty skos:relatedMatch ;
+  sssom:mapping_justification semapv:ManualMappingCuration ;
+  owl:versionInfo "final" .
+
+<urn:cirpass2:eudpp#DigitalProductPassport/appliesToProduct/hasManufacturer/actorName>
+  sth:pathFromRoot "DigitalProductPassport/appliesToProduct/hasManufacturer/actorName" ;
+  sh:datatype xsd:string ;
+  sth:property <http://dpp.taltech.ee/EUDPP#actorName> .
+
+<urn:kezzler:textiledpp#TextileDPP/brandName>
+  sth:pathFromRoot "TextileDPP/brandName" ;
+  sh:datatype xsd:string ;
+  sth:property <urn:brandName> .
+
+<https://dpp.vocabulary-hub.eu/mapping/ElementMapping_62caedb9-824c-4090-86d3-16bb36fb3b81>
+  a sssom:Mapping ;
+  owl:annotatedSource <urn:cirpass2:eudpp#DigitalProductPassport/appliesToProduct/hasManufacturer/electronicContact> ;
+  sssom:subject_label "Digital Product Passport/Applies to product/Has manufacturer/Electronic contact" ;
+  owl:annotatedTarget <urn:kezzler:textiledpp#TextileDPP/emailAddress> ;
+  sssom:object_label "TextileDPP/emailAddress" ;
+  owl:annotatedProperty skos:relatedMatch ;
+  sssom:mapping_justification semapv:ManualMappingCuration ;
+  owl:versionInfo "final" .
+
+<urn:cirpass2:eudpp#DigitalProductPassport/appliesToProduct/hasManufacturer/electronicContact>
+  sth:pathFromRoot "DigitalProductPassport/appliesToProduct/hasManufacturer/electronicContact" ;
+  sh:datatype xsd:string ;
+  sth:property <http://dpp.taltech.ee/EUDPP#electronicContact> .
+
+<urn:kezzler:textiledpp#TextileDPP/emailAddress>
+  sth:pathFromRoot "TextileDPP/emailAddress" ;
+  sh:datatype xsd:string ;
+  sth:property <urn:emailAddress> .
+
+<https://dpp.vocabulary-hub.eu/mapping/ElementMapping_80ca2c2d-6c48-495f-8590-9127e28c9445>
+  a sssom:Mapping ;
+  owl:annotatedSource <urn:cirpass2:eudpp#DigitalProductPassport/appliesToProduct/hasManufacturer/actorName> ;
+  sssom:subject_label "Digital Product Passport/Applies to product/Has manufacturer/Actor name" ;
+  owl:annotatedTarget <urn:kezzler:textiledpp#TextileDPP/companyName> ;
+  sssom:object_label "TextileDPP/companyName" ;
+  owl:annotatedProperty skos:relatedMatch ;
+  sssom:mapping_justification semapv:ManualMappingCuration ;
+  owl:versionInfo "final" .
+
+<urn:kezzler:textiledpp#TextileDPP/companyName>
+  sth:pathFromRoot "TextileDPP/companyName" ;
+  sh:datatype xsd:string ;
+  sth:property <urn:companyName> .
+
+<https://dpp.vocabulary-hub.eu/mapping/ElementMapping_8a5a378c-276d-42b3-8972-8739e5c2532b>
+  a sssom:Mapping ;
+  owl:annotatedSource <urn:cirpass2:eudpp#DigitalProductPassport/appliesToProduct/containsSubstanceOfConcern> ;
+  sssom:subject_label "Digital Product Passport/Applies to product/Contains substance of concern" ;
+  owl:annotatedTarget <urn:kezzler:textiledpp#TextileDPP/materialComponent> ;
+  sssom:object_label "TextileDPP/materialComponent" ;
+  owl:annotatedProperty skos:relatedMatch ;
+  sssom:mapping_justification semapv:ManualMappingCuration ;
+  owl:versionInfo "final" .
+
+<urn:cirpass2:eudpp#DigitalProductPassport/appliesToProduct/containsSubstanceOfConcern>
+  sth:pathFromRoot "DigitalProductPassport/appliesToProduct/containsSubstanceOfConcern" ;
+  sh:class <http://dpp.taltech.ee/EUDPP#SubstanceOfConcern> ;
+  sth:property <http://dpp.taltech.ee/EUDPP#containsSubstanceOfConcern> .
+
+<urn:kezzler:textiledpp#TextileDPP/materialComponent>
+  sth:pathFromRoot "TextileDPP/materialComponent" ;
+  sh:class xsd:anyComplexType ;
+  sth:property <urn:materialComponent> .
+
+<https://dpp.vocabulary-hub.eu/mapping/ElementMapping_97064544-bfa6-4f6e-881c-064e602355fa>
+  a sssom:Mapping ;
+  owl:annotatedSource <urn:cirpass2:eudpp#DigitalProductPassport/status> ;
+  sssom:subject_label "Digital Product Passport/DPP status" ;
+  owl:annotatedTarget <urn:kezzler:textiledpp#TextileDPP/lifecycleState> ;
+  sssom:object_label "TextileDPP/lifecycleState" ;
+  owl:annotatedProperty skos:relatedMatch ;
+  sssom:mapping_justification semapv:ManualMappingCuration ;
+  owl:versionInfo "final" .
+
+<urn:cirpass2:eudpp#DigitalProductPassport/status>
+  sth:pathFromRoot "DigitalProductPassport/status" ;
+  sh:class [ ] ;
+  sth:property <http://dpp.taltech.ee/EUDPP#status> .
+
+<urn:kezzler:textiledpp#TextileDPP/lifecycleState>
+  sth:pathFromRoot "TextileDPP/lifecycleState" ;
+  sh:datatype xsd:string ;
+  sth:property <urn:lifecycleState> .
+
+<https://dpp.vocabulary-hub.eu/mapping/ElementMapping_9b7a9d60-0701-4e61-bb54-da31e8beb2de>
+  a sssom:Mapping ;
+  owl:annotatedSource <urn:cirpass2:eudpp#DigitalProductPassport/uniqueDPPID> ;
+  sssom:subject_label "Digital Product Passport/Unique DPP ID" ;
+  owl:annotatedTarget <urn:kezzler:textiledpp#TextileDPP/passportId> ;
+  sssom:object_label "TextileDPP/passportId" ;
+  owl:annotatedProperty skos:relatedMatch ;
+  sssom:mapping_justification semapv:ManualMappingCuration ;
+  owl:versionInfo "final" .
+
+<urn:cirpass2:eudpp#DigitalProductPassport/uniqueDPPID>
+  sth:pathFromRoot "DigitalProductPassport/uniqueDPPID" ;
+  sh:datatype xsd:anyURI ;
+  sth:property <http://dpp.taltech.ee/EUDPP#uniqueDPPID> .
+
+<urn:kezzler:textiledpp#TextileDPP/passportId>
+  sth:pathFromRoot "TextileDPP/passportId" ;
+  sh:datatype xsd:anyURI ;
+  sth:property <urn:passportId> .
+
+<https://dpp.vocabulary-hub.eu/mapping/ElementMapping_bad05628-2c5b-4458-9a4a-750d15e8b09b>
+  a sssom:Mapping ;
+  owl:annotatedSource <urn:cirpass2:eudpp#DigitalProductPassport/appliesToProduct/hasManufacturer/registeredTradeName> ;
+  sssom:subject_label "Digital Product Passport/Applies to product/Has manufacturer/Registered trade name" ;
+  owl:annotatedTarget <urn:kezzler:textiledpp#TextileDPP/companyRegistration> ;
+  sssom:object_label "TextileDPP/companyRegistration" ;
+  owl:annotatedProperty skos:relatedMatch ;
+  sssom:mapping_justification semapv:ManualMappingCuration ;
+  owl:versionInfo "final" .
+
+<urn:cirpass2:eudpp#DigitalProductPassport/appliesToProduct/hasManufacturer/registeredTradeName>
+  sth:pathFromRoot "DigitalProductPassport/appliesToProduct/hasManufacturer/registeredTradeName" ;
+  sh:datatype xsd:string ;
+  sth:property <http://dpp.taltech.ee/EUDPP#registeredTradeName> .
+
+<urn:kezzler:textiledpp#TextileDPP/companyRegistration>
+  sth:pathFromRoot "TextileDPP/companyRegistration" ;
+  sh:datatype xsd:string ;
+  sth:property <urn:companyRegistration> .
+
+<https://dpp.vocabulary-hub.eu/mapping/ElementMapping_f12328af-84fb-495f-9fb7-f790249de36c>
+  a sssom:Mapping ;
+  owl:annotatedSource <urn:cirpass2:eudpp#DigitalProductPassport/appliesToProduct/hasManufacturer/postalAddress> ;
+  sssom:subject_label "Digital Product Passport/Applies to product/Has manufacturer/Postal address" ;
+  owl:annotatedTarget <urn:kezzler:textiledpp#TextileDPP/postalAddress> ;
+  sssom:object_label "TextileDPP/postalAddress" ;
+  owl:annotatedProperty skos:relatedMatch ;
+  sssom:mapping_justification semapv:ManualMappingCuration ;
+  owl:versionInfo "final" .
+
+<urn:cirpass2:eudpp#DigitalProductPassport/appliesToProduct/hasManufacturer/postalAddress>
+  sth:pathFromRoot "DigitalProductPassport/appliesToProduct/hasManufacturer/postalAddress" ;
+  sh:datatype xsd:string ;
+  sth:property <http://dpp.taltech.ee/EUDPP#postalAddress> .
+
+<urn:kezzler:textiledpp#TextileDPP/postalAddress>
+  sth:pathFromRoot "TextileDPP/postalAddress" ;
+  sh:datatype xsd:string ;
+  sth:property <urn:postalAddress> .
+

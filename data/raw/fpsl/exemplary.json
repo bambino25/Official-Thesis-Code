@@ -1,0 +1,304 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ExamplaryOrder",
+  "description": "Voorbeeld-berichtformaat van een fictieve maar realistisch ogende vervoerder. Bedoeld als referentiemodel zonder NDA informatie te delen. Eén bericht beschrijft één container-transportorder met een hoofdadres-paar (één laadlocatie en één losadres) en een arbitrair aantal tussenstops. Alle datums/tijden zijn ISO 8601 met UTC-offset; alle gewichten zijn in kilogram, alle temperaturen in graden Celsius. Bedragen zijn in eurocent (gehele getallen) om afrondingsproblemen met floats te vermijden.",
+  "type": "object",
+  "required": [
+    "messageId",
+    "sentAt",
+    "schemaVersion",
+    "sender",
+    "order"
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "messageId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "Unieke identificatie van dit individuele bericht. Als een messageId meerdere keren voorkomt, dan is de meest recente een retry en het meest up-to-date"
+    },
+    "sentAt": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Tijdstip waarop het bericht door de inzender is samengesteld, in ISO 8601 met expliciete tijdzone-offset"
+    },
+    "sender": {
+      "type": "object",
+      "description": "Identificatie van de partij die het bericht verstuurt",
+      "required": ["code", "name"],
+      "additionalProperties": true,
+      "properties": {
+        "code": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]{3,8}$",
+          "description": "Korte unieke code van de inzender, hoofdletters en cijfers"
+        },
+        "name": {
+          "type": "string",
+          "description": "Volledige bedrijfsnaam van de inzender"
+        }
+      }
+    },
+    "order": {
+      "type": "object",
+      "description": "De eigenlijke transportorder",
+      "required": [
+        "orderNumber",
+        "movementType",
+        "container",
+        "stops"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "orderNumber": {
+          "type": "string",
+          "description": "Order-identificatie zoals door de inzender gebruikt"
+        },
+        "customerReference": {
+          "type": "string",
+          "description": "Externe referentie van de eindklant (PO-nummer, boekingsreferentie oid)"
+        },
+        "movementType": {
+          "type": "string",
+          "enum": ["IMPORT", "EXPORT", "SHUNT", "REPOSITION"],
+          "description": "Type beweging. IMPORT = container vanuit haven naar inland; EXPORT = container vanuit inland naar haven; SHUNT = verplaatsing tussen twee terminals/depots; REPOSITION = lege container herpositioneren"
+        },
+        "priority": {
+          "type": "string",
+          "enum": ["STANDARD", "URGENT", "DEFERRED"],
+          "default": "STANDARD",
+          "description": "Aflevervolgorde-indicatie voor de planner"
+        },
+        "incoterm": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$",
+          "description": "Incoterms 2020-code (bv. 'FCA', 'DAP', 'CIF'). Optioneel"
+        },
+        "container": { "$ref": "#/$defs/container" },
+        "cargo": { "$ref": "#/$defs/cargo" },
+        "stops": {
+          "type": "array",
+          "description": "Geordende lijst van stops in chronologische volgorde. Bevat ten minste één LOAD- en één UNLOAD-stop",
+          "minItems": 2,
+          "items": { "$ref": "#/$defs/stop" }
+        },
+        "charges": {
+          "type": "array",
+          "description": "Optionele lijst van vooraf overeengekomen toeslagen of kosten",
+          "items": { "$ref": "#/$defs/charge" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "container": {
+      "type": "object",
+      "description": "Beschrijving van de container/equipment",
+      "required": ["isoType"],
+      "additionalProperties": true,
+      "properties": {
+        "number": {
+          "type": "string",
+          "pattern": "^[A-Z]{4}\\d{7}$",
+          "description": "Containernummer volgens ISO 6346 (vier letters gevolgd door zeven cijfers, inclusief check digit). Mag ontbreken indien nog niet toegewezen"
+        },
+        "isoType": {
+          "type": "string",
+          "pattern": "^[0-9A-Z]{4}$",
+          "description": "ISO 6346 size/type-code (4 tekens), bv. '22G1', '45R1'"
+        },
+        "tareKg": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Tarragewicht van de lege container in kg"
+        },
+        "maxGrossKg": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Maximaal toegestaan brutogewicht in kg (cargo + tarra)"
+        },
+        "shipperOwned": {
+          "type": "boolean",
+          "default": false,
+          "description": "True als het om een SOC (Shipper Owned Container) gaat in plaats van een carrier-container"
+        },
+        "reefer": {
+          "type": "object",
+          "description": "Reefer-instellingen. Aanwezig als de container temperatuurgecontroleerd is",
+          "required": ["setpointCelsius"],
+          "additionalProperties": true,
+          "properties": {
+            "setpointCelsius": {
+              "type": "number",
+              "minimum": -40,
+              "maximum": 40,
+              "description": "Gewenste temperatuur in graden Celsius"
+            },
+            "ventilationPercent": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100,
+              "description": "Ventilatie-openstand als percentage"
+            },
+            "humidityPercent": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100,
+              "description": "Doelvochtigheid als percentage. Optioneel"
+            }
+          }
+        }
+      }
+    },
+    "cargo": {
+      "type": "object",
+      "description": "Beschrijving van de te vervoeren lading",
+      "additionalProperties": true,
+      "properties": {
+        "description": {
+          "type": "string",
+          "description": "Vrije tekstomschrijving van de goederen"
+        },
+        "grossWeightKg": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Brutogewicht van de lading in kg"
+        },
+        "packageCount": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Aantal collo (pallets, dozen, etc.)"
+        },
+        "packageType": {
+          "type": "string",
+          "description": "Verpakkingstype, bv. 'PALLET', 'CARTON', 'DRUM'"
+        },
+        "hazardous": {
+          "type": "object",
+          "description": "Aanwezig als het om gevaarlijke goederen gaat",
+          "required": ["unNumber", "imdgClass"],
+          "additionalProperties": true,
+          "properties": {
+            "unNumber": {
+              "type": "string",
+              "pattern": "^UN\\d{4}$",
+              "description": "UN-nummer in notatie 'UN' gevolgd door vier cijfers"
+            },
+            "imdgClass": {
+              "type": "string",
+              "description": "IMDG-klasse, bv. '3', '8', '6.1'"
+            },
+            "packingGroup": {
+              "type": "string",
+              "enum": ["I", "II", "III"],
+              "description": "Verpakkingsgroep (Romeinse cijfers I, II of III)"
+            }
+          }
+        }
+      }
+    },
+    "stop": {
+      "type": "object",
+      "description": "Eén stop in het transportplan",
+      "required": ["sequence", "stopType", "location", "scheduledAt"],
+      "additionalProperties": true,
+      "properties": {
+        "sequence": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "1-gebaseerd volgnummer binnen 'stops'"
+        },
+        "stopType": {
+          "type": "string",
+          "enum": ["PICKUP", "LOAD", "UNLOAD", "DROPOFF", "WAYPOINT"],
+          "description": "PICKUP = lege container ophalen; LOAD = beladen; UNLOAD = ontladen; DROPOFF = lege container afgeven; WAYPOINT = niet-belaad/-ontlaadstop (bv. weegbrug)"
+        },
+        "location": { "$ref": "#/$defs/location" },
+        "scheduledAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Geplande aankomsttijd op deze stop, ISO 8601 met tijdzone-offset. Eén exact tijdstip; de ontvanger is zelf verantwoordelijk voor het toepassen van een eventuele aankomstmarge"
+        },
+        "contact": { "$ref": "#/$defs/contact" },
+        "instructions": {
+          "type": "string",
+          "description": "Vrije-tekstinstructies voor de chauffeur"
+        }
+      }
+    },
+    "location": {
+      "type": "object",
+      "description": "Fysieke locatie",
+      "required": ["name", "address"],
+      "additionalProperties": true,
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Naam van de locatie (terminal, depot of klant)"
+        },
+        "locationCode": {
+          "type": "string",
+          "description": "Optionele interne of UN/LOCODE-aanduiding van de locatie"
+        },
+        "address": {
+          "type": "object",
+          "description": "Postadres",
+          "required": ["city", "country"],
+          "additionalProperties": true,
+          "properties": {
+            "street": { "type": "string" },
+            "houseNumber": { "type": "string" },
+            "postalCode": { "type": "string" },
+            "city": { "type": "string" },
+            "country": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$",
+              "description": "ISO 3166-1 alpha-2 landcode"
+            }
+          }
+        }
+      }
+    },
+    "contact": {
+      "type": "object",
+      "description": "Contactpersoon op een locatie",
+      "additionalProperties": true,
+      "properties": {
+        "name": { "type": "string" },
+        "phone": {
+          "type": "string",
+          "description": "Telefoonnummer in E.164-notatie wordt geadviseerd maar niet afgedwongen"
+        },
+        "email": {
+          "type": "string",
+          "format": "email"
+        }
+      }
+    },
+    "charge": {
+      "type": "object",
+      "description": "Vooraf overeengekomen toeslag of kostenpost",
+      "required": ["code", "amountCents", "currency"],
+      "additionalProperties": true,
+      "properties": {
+        "code": {
+          "type": "string",
+          "description": "Korte code van de toeslag, bv. 'WAIT', 'TOLL', 'ADR'"
+        },
+        "description": {
+          "type": "string",
+          "description": "Tekstuele toelichting"
+        },
+        "amountCents": {
+          "type": "integer",
+          "description": "Bedrag in eurocent (geen floats om afrondingsproblemen te vermijden). Negatief is toegestaan voor kortingen"
+        },
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$",
+          "description": "ISO 4217 valutacode, bv. 'EUR'"
+        }
+      }
+    }
+  }
+}
