@@ -16,3 +16,4 @@ data/raw/user/
 data/embeddings/
 
 .env
+*.log
